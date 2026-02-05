@@ -1,0 +1,1345 @@
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-1.1064186096191406
+INFO:__main__:Loss: f-0.4520989656448364
+INFO:__main__:Loss: f-9.887558937072754
+INFO:__main__:Loss: f-13.425148963928223
+INFO:__main__:Loss: f-15.465048789978027
+INFO:__main__:Loss: f-18.29573631286621
+INFO:__main__:Loss: f-12.671553611755371
+INFO:__main__:Loss: f-15.567601203918457
+INFO:__main__:Loss: f-14.868038177490234
+INFO:__main__:Loss: f-19.58453369140625
+INFO:__main__:Loss: f-17.08177947998047
+INFO:__main__:Loss: f-13.631053924560547
+INFO:__main__:Loss: f-16.04481315612793
+INFO:__main__:Loss: f-19.21448516845703
+INFO:__main__:Loss: f-16.831565856933594
+INFO:__main__:Loss: f-18.881916046142578
+INFO:__main__:Loss: f-20.152143478393555
+INFO:__main__:Loss: f-15.644502639770508
+INFO:__main__:Loss: f-13.739114761352539
+INFO:__main__:Loss: f-16.71000862121582
+INFO:__main__:Loss: f-16.37555694580078
+INFO:__main__:Loss: f-17.985185623168945
+INFO:__main__:Loss: f-14.729750633239746
+INFO:__main__:Loss: f-18.064250946044922
+INFO:__main__:Loss: f-14.940912246704102
+INFO:__main__:Loss: f-14.291033744812012
+INFO:__main__:Loss: f-20.563920974731445
+INFO:__main__:Loss: f-13.582243919372559
+INFO:__main__:Loss: f-18.530298233032227
+INFO:__main__:Loss: f-17.201196670532227
+INFO:__main__:Loss: f-17.21799659729004
+INFO:__main__:Loss: f-14.02064037322998
+INFO:__main__:Loss: f-16.725910186767578
+INFO:__main__:Loss: f-16.21615219116211
+INFO:__main__:Loss: f-15.807008743286133
+INFO:__main__:Loss: f-20.237796783447266
+INFO:__main__:Loss: f-12.73512077331543
+INFO:__main__:Loss: f-17.12468719482422
+INFO:__main__:Loss: f-17.718759536743164
+INFO:__main__:Loss: f-14.869466781616211
+INFO:__main__:Loss: f-17.590532302856445
+INFO:__main__:Loss: f-14.476347923278809
+INFO:__main__:Loss: f-14.388285636901855
+INFO:__main__:Loss: f-9.911284446716309
+INFO:__main__:Loss: f-22.11624526977539
+INFO:__main__:Loss: f-15.765339851379395
+INFO:__main__:Loss: f-14.683624267578125
+INFO:__main__:Loss: f-19.586355209350586
+INFO:__main__:Loss: f-17.029193878173828
+INFO:__main__:Loss: f-16.848615646362305
+INFO:__main__:Loss: f-18.77617835998535
+INFO:__main__:Loss: f-15.681915283203125
+INFO:__main__:Loss: f-12.568375587463379
+INFO:__main__:Loss: f-15.706843376159668
+INFO:__main__:Loss: f-13.192402839660645
+INFO:__main__:Loss: f-13.07485580444336
+INFO:__main__:Loss: f-12.422670364379883
+INFO:__main__:Loss: f-17.69811248779297
+INFO:__main__:Loss: f-19.139856338500977
+INFO:__main__:Loss: f-14.616328239440918
+INFO:__main__:Loss: f-12.791839599609375
+INFO:__main__:Loss: f-11.761205673217773
+INFO:__main__:Loss: f-10.12464427947998
+INFO:__main__:Loss: f-17.299617767333984
+INFO:__main__:Loss: f-11.739643096923828
+INFO:__main__:Loss: f-13.489031791687012
+INFO:__main__:Loss: f-17.230924606323242
+INFO:__main__:Loss: f-17.791088104248047
+INFO:__main__:Loss: f-14.66313362121582
+INFO:__main__:Loss: f-17.512189865112305
+INFO:__main__:Loss: f-14.894810676574707
+INFO:__main__:Loss: f-16.306026458740234
+INFO:__main__:Loss: f-17.092050552368164
+INFO:__main__:Loss: f-15.550058364868164
+INFO:__main__:Loss: f-14.688607215881348
+INFO:__main__:Loss: f-15.933608055114746
+INFO:__main__:Loss: f-16.07269859313965
+INFO:__main__:Loss: f-12.502622604370117
+INFO:__main__:Loss: f-14.999375343322754
+INFO:__main__:Loss: f-11.663660049438477
+INFO:__main__:Loss: f-10.086943626403809
+INFO:__main__:Loss: f-8.84128189086914
+INFO:__main__:Loss: f-10.612422943115234
+INFO:__main__:Loss: f-15.390317916870117
+INFO:__main__:Loss: f-13.077718734741211
+INFO:__main__:Loss: f-12.74735164642334
+INFO:__main__:Loss: f-9.986220359802246
+INFO:__main__:Loss: f-13.50613784790039
+INFO:__main__:Loss: f-14.459197044372559
+INFO:__main__:Loss: f-18.497636795043945
+INFO:__main__:Loss: f-16.873756408691406
+INFO:__main__:Loss: f-17.006532669067383
+INFO:__main__:Loss: f-15.715409278869629
+INFO:__main__:Loss: f-15.351201057434082
+INFO:__main__:Loss: f-11.575867652893066
+INFO:__main__:Loss: f-12.169078826904297
+INFO:__main__:Loss: f-11.954164505004883
+INFO:__main__:Loss: f-11.473409652709961
+INFO:__main__:Loss: f-16.23647689819336
+INFO:__main__:Loss: f-16.962284088134766
+INFO:__main__:Loss: f-11.447518348693848
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.24039801955223083
+INFO:__main__:Loss: f-1.2869222164154053
+INFO:__main__:Loss: f-1.0225328207015991
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.2384708970785141
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-1.5244288444519043
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.7548711895942688
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.1973637491464615
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.2239762246608734
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.3200293183326721
+INFO:__main__:Loss: f-0.4801492989063263
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.2604648768901825
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.18408916890621185
+INFO:__main__:Loss: f-0.251730740070343
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.34936216473579407
+INFO:__main__:Loss: f-0.19694946706295013
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.22401705384254456
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-1.4730994701385498
+INFO:__main__:Loss: f-0.29522180557250977
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-1.0611813068389893
+INFO:__main__:Loss: f-0.535778284072876
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.3221736252307892
+INFO:__main__:Loss: f-0.5618246793746948
+INFO:__main__:Loss: f-1.1232692003250122
+INFO:__main__:Loss: f-0.36480462551116943
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.2530338168144226
+INFO:__main__:Loss: f-0.24115994572639465
+INFO:__main__:Loss: f-0.5489557981491089
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.30359429121017456
+INFO:__main__:Loss: f-2.4902851581573486
+INFO:__main__:Loss: f-2.1247122287750244
+INFO:__main__:Loss: f-5.7107768058776855
+INFO:__main__:Loss: f-9.563748359680176
+INFO:__main__:Loss: f-6.184786796569824
+INFO:__main__:Loss: f-7.919209003448486
+INFO:__main__:Loss: f-9.959981918334961
+INFO:__main__:Loss: f-6.384933948516846
+INFO:__main__:Loss: f-8.481491088867188
+INFO:__main__:Loss: f-7.574228763580322
+INFO:__main__:Loss: f-7.338986873626709
+INFO:__main__:Loss: f-6.627286911010742
+INFO:__main__:Loss: f-3.6957571506500244
+INFO:__main__:Loss: f-6.980654716491699
+INFO:__main__:Loss: f-11.662945747375488
+INFO:__main__:Loss: f-10.280041694641113
+INFO:__main__:Loss: f-9.425066947937012
+INFO:__main__:Loss: f-8.083650588989258
+INFO:__main__:Loss: f-9.830302238464355
+INFO:__main__:Loss: f-3.3290066719055176
+INFO:__main__:Loss: f-6.884947776794434
+INFO:__main__:Loss: f-5.891854286193848
+INFO:__main__:Loss: f-4.928396224975586
+INFO:__main__:Loss: f-4.215571403503418
+INFO:__main__:Loss: f-5.173238277435303
+INFO:__main__:Loss: f-5.662527561187744
+INFO:__main__:Loss: f-2.99761700630188
+INFO:__main__:Loss: f-2.9214706420898438
+INFO:__main__:Loss: f-5.861250877380371
+INFO:__main__:Loss: f-6.041174411773682
+INFO:__main__:Loss: f-4.344633102416992
+INFO:__main__:Loss: f-4.013671875
+INFO:__main__:Loss: f-6.149448871612549
+INFO:__main__:Loss: f-7.30896520614624
+INFO:__main__:Loss: f-6.768658638000488
+INFO:__main__:Loss: f-3.5899882316589355
+INFO:__main__:Loss: f-5.59411096572876
+INFO:__main__:Loss: f-4.995372295379639
+INFO:__main__:Loss: f-2.7858879566192627
+INFO:__main__:Loss: f-9.168684959411621
+INFO:__main__:Loss: f-12.198583602905273
+INFO:__main__:Loss: f-6.515687465667725
+INFO:__main__:Loss: f-8.843133926391602
+INFO:__main__:Loss: f-4.62584924697876
+INFO:__main__:Loss: f-5.314775466918945
+INFO:__main__:Loss: f-6.282763957977295
+INFO:__main__:Loss: f-8.37328052520752
+INFO:__main__:Loss: f-5.545601844787598
+INFO:__main__:Loss: f-6.724071025848389
+INFO:__main__:Loss: f-2.7388103008270264
+INFO:__main__:Loss: f-4.38258695602417
+INFO:__main__:Loss: f-5.35230827331543
+INFO:__main__:Loss: f-5.593801975250244
+INFO:__main__:Loss: f-2.06681227684021
+INFO:__main__:Loss: f-3.5339503288269043
+INFO:__main__:Loss: f-2.34087872505188
+INFO:__main__:Loss: f-1.6128290891647339
+INFO:__main__:Loss: f-0.7521723508834839
+INFO:__main__:Loss: f-1.4430023431777954
+INFO:__main__:Loss: f-1.4923443794250488
+INFO:__main__:Loss: f-2.6180198192596436
+INFO:__main__:Loss: f-3.8272745609283447
+INFO:__main__:Loss: f-2.960127353668213
+INFO:__main__:Loss: f-1.2367690801620483
+INFO:__main__:Loss: f-1.7161924839019775
+INFO:__main__:Loss: f-2.0813374519348145
+INFO:__main__:Loss: f-7.163694858551025
+INFO:__main__:Loss: f-6.99193811416626
+INFO:__main__:Loss: f-7.763404846191406
+INFO:__main__:Loss: f-5.0884222984313965
+INFO:__main__:Loss: f-7.079095363616943
+INFO:__main__:Loss: f-7.233110427856445
+INFO:__main__:Loss: f-6.364083766937256
+INFO:__main__:Loss: f-4.440404415130615
+INFO:__main__:Loss: f-4.27959680557251
+INFO:__main__:Loss: f-5.12122917175293
+INFO:__main__:Loss: f-4.680777549743652
+INFO:__main__:Loss: f-3.3621320724487305
+INFO:__main__:Loss: f-0.9215512871742249
+INFO:__main__:Loss: f-1.1420009136199951
+INFO:__main__:Loss: f-2.803844690322876
+INFO:__main__:Loss: f-0.563802182674408
+INFO:__main__:Loss: f-2.5522499084472656
+INFO:__main__:Loss: f-4.688592910766602
+INFO:__main__:Loss: f-0.7053095698356628
+INFO:__main__:Loss: f-3.6520228385925293
+INFO:__main__:Loss: f-4.427229881286621
+INFO:__main__:Loss: f-1.3469570875167847
+INFO:__main__:Loss: f-2.798198699951172
+INFO:__main__:Loss: f-4.89483118057251
+INFO:__main__:Loss: f-5.739188194274902
+INFO:__main__:Loss: f-3.986539125442505
+INFO:__main__:Loss: f-6.233092784881592
+INFO:__main__:Loss: f-6.141718864440918
+INFO:__main__:Loss: f-1.6485837697982788
+INFO:__main__:Loss: f-2.1461617946624756
+INFO:__main__:Loss: f-4.3101725578308105
+INFO:__main__:Loss: f-2.0887229442596436
+INFO:__main__:Loss: f-1.4190809726715088
+INFO:__main__:Loss: f-0.42586976289749146
+INFO:__main__:Loss: f-4.891024112701416
+INFO:__main__:Loss: f-6.519960880279541
+INFO:__main__:Loss: f-8.533452987670898
+INFO:__main__:Loss: f-3.1162571907043457
+INFO:__main__:Loss: f-1.6602376699447632
+INFO:__main__:Loss: f-3.4553399085998535
+INFO:__main__:Loss: f-5.06585693359375
+INFO:__main__:Loss: f-4.439199447631836
+INFO:__main__:Loss: f-3.291991710662842
+INFO:__main__:Loss: f-1.6950751543045044
+INFO:__main__:Loss: f-0.5048285722732544
+INFO:__main__:Loss: f-2.7026822566986084
+INFO:__main__:Loss: f-1.8806887865066528
+INFO:__main__:Loss: f-2.111720561981201
+INFO:__main__:Loss: f-4.371825695037842
+INFO:__main__:Loss: f-6.73906946182251
+INFO:__main__:Loss: f-5.408997058868408
+INFO:__main__:Loss: f-2.446692705154419
+INFO:__main__:Loss: f-4.005917072296143
+INFO:__main__:Loss: f-1.1723872423171997
+INFO:__main__:Loss: f-2.1173410415649414
+INFO:__main__:Loss: f-2.074291467666626
+INFO:__main__:Loss: f-2.215597629547119
+INFO:__main__:Loss: f-1.6057049036026
+INFO:__main__:Loss: f-0.5222330689430237
+INFO:__main__:Loss: f-1.3173874616622925
+INFO:__main__:Loss: f-1.5745320320129395
+INFO:__main__:Loss: f-0.8520532250404358
+INFO:__main__:Loss: f-0.6627829074859619
+INFO:__main__:Loss: f-2.3771865367889404
+INFO:__main__:Loss: f-1.834457278251648
+INFO:__main__:Loss: f-0.5316793918609619
+INFO:__main__:Loss: f-1.172017216682434
+INFO:__main__:Loss: f-2.204906702041626
+INFO:__main__:Loss: f-2.2944304943084717
+INFO:__main__:Loss: f-3.1964426040649414
+INFO:__main__:Loss: f-0.28191548585891724
+INFO:__main__:Loss: f-2.494189977645874
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.5170498490333557
+INFO:__main__:Loss: f-0.933050274848938
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.182612806558609
+INFO:__main__:Loss: f-1.224035620689392
+INFO:__main__:Loss: f-0.8087164759635925
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-1.7298970222473145
+INFO:__main__:Loss: f-1.5108309984207153
+INFO:__main__:Loss: f-0.14012528955936432
+INFO:__main__:Loss: f-0.3972192704677582
+INFO:__main__:Loss: f-1.3648115396499634
+INFO:__main__:Loss: f-2.6813035011291504
+INFO:__main__:Loss: f-1.1686705350875854
+INFO:__main__:Loss: f-2.202653408050537
+INFO:__main__:Loss: f-2.410231113433838
+INFO:__main__:Loss: f-6.212701320648193
+INFO:__main__:Loss: f-2.6247427463531494
+INFO:__main__:Loss: f-2.4700205326080322
+INFO:__main__:Loss: f-0.798199474811554
+INFO:__main__:Loss: f-2.2467381954193115
+INFO:__main__:Loss: f-0.3946605622768402
+INFO:__main__:Loss: f-2.2357864379882812
+INFO:__main__:Loss: f-4.468122482299805
+INFO:__main__:Loss: f-6.8785810470581055
+INFO:__main__:Loss: f-4.40201473236084
+INFO:__main__:Loss: f-2.4102048873901367
+INFO:__main__:Loss: f-3.5946075916290283
+INFO:__main__:Loss: f-3.207251787185669
+INFO:__main__:Loss: f-6.8437418937683105
+INFO:__main__:Loss: f-5.731894016265869
+INFO:__main__:Loss: f-3.338759660720825
+INFO:__main__:Loss: f-2.783236026763916
+INFO:__main__:Loss: f-0.18581070005893707
+INFO:__main__:Loss: f-1.232045292854309
+INFO:__main__:Loss: f-1.4433709383010864
+INFO:__main__:Loss: f-3.791473865509033
+INFO:__main__:Loss: f-5.85494327545166
+INFO:__main__:Loss: f-4.80613899230957
+INFO:__main__:Loss: f-5.19190788269043
+INFO:__main__:Loss: f-6.329959392547607
+INFO:__main__:Loss: f-7.06282377243042
+INFO:__main__:Loss: f-5.147221565246582
+INFO:__main__:Loss: f-1.0825843811035156
+INFO:__main__:Loss: f-1.5632909536361694
+INFO:__main__:Loss: f-3.655014753341675
+INFO:__main__:Loss: f-4.894716739654541
+INFO:__main__:Loss: f-3.993664026260376
+INFO:__main__:Loss: f-2.6787688732147217
+INFO:__main__:Loss: f-4.869518756866455
+INFO:__main__:Loss: f-5.572787761688232
+INFO:__main__:Loss: f-5.904916286468506
+INFO:__main__:Loss: f-5.2704243659973145
+INFO:__main__:Loss: f-4.611014366149902
+INFO:__main__:Loss: f-3.0782089233398438
+INFO:__main__:Loss: f-3.4783716201782227
+INFO:__main__:Loss: f-4.493590831756592
+INFO:__main__:Loss: f-3.570026397705078
+INFO:__main__:Loss: f-2.07503080368042
+INFO:__main__:Loss: f-1.367505669593811
+INFO:__main__:Loss: f-0.3972686231136322
+INFO:__main__:Loss: f-2.6065547466278076
+INFO:__main__:Loss: f-4.6332316398620605
+INFO:__main__:Loss: f-4.976152420043945
+INFO:__main__:Loss: f-5.05993127822876
+INFO:__main__:Loss: f-5.740472316741943
+INFO:__main__:Loss: f-7.7856597900390625
+INFO:__main__:Loss: f-7.921579837799072
+INFO:__main__:Loss: f-9.116534233093262
+INFO:__main__:Loss: f-8.683026313781738
+INFO:__main__:Loss: f-7.288186073303223
+INFO:__main__:Loss: f-6.4182233810424805
+INFO:__main__:Loss: f-9.14063549041748
+INFO:__main__:Loss: f-8.110891342163086
+INFO:__main__:Loss: f-8.422965049743652
+INFO:__main__:Loss: f-9.893831253051758
+INFO:__main__:Loss: f-10.008339881896973
+INFO:__main__:Loss: f-8.053645133972168
+INFO:__main__:Loss: f-7.235621452331543
+INFO:__main__:Loss: f-10.670135498046875
+INFO:__main__:Loss: f-5.256941318511963
+INFO:__main__:Loss: f-10.322021484375
+INFO:__main__:Loss: f-5.530823230743408
+INFO:__main__:Loss: f-6.620487689971924
+INFO:__main__:Loss: f-3.6969306468963623
+INFO:__main__:Loss: f-3.50858473777771
+INFO:__main__:Loss: f-3.4254252910614014
+INFO:__main__:Loss: f-5.151978492736816
+INFO:__main__:Loss: f-2.3789985179901123
+INFO:__main__:Loss: f-1.4599007368087769
+INFO:__main__:Loss: f-0.5949390530586243
+INFO:__main__:Loss: f-0.24071629345417023
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.29818040132522583
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.24445079267024994
+INFO:__main__:Loss: f-0.8897295594215393
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.5387868881225586
+INFO:__main__:Loss: f-0.6294810175895691
+INFO:__main__:Loss: f-0.4516523778438568
+INFO:__main__:Loss: f-0.6811944246292114
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-1.1537625789642334
+INFO:__main__:Loss: f-1.4868839979171753
+INFO:__main__:Loss: f-1.5502269268035889
+INFO:__main__:Loss: f-0.19445644319057465
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.5060321688652039
+INFO:__main__:Loss: f-0.22714915871620178
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.14090779423713684
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.18483883142471313
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.790162980556488
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.5081448554992676
+INFO:__main__:Loss: f-0.2797614634037018
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-1.0084730386734009
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.839391827583313
+INFO:__main__:Loss: f-12.237916946411133
+INFO:__main__:Loss: f-16.792591094970703
+INFO:__main__:Loss: f-21.766935348510742
+INFO:__main__:Loss: f-17.69419288635254
+INFO:__main__:Loss: f-18.35750389099121
+INFO:__main__:Loss: f-20.412683486938477
+INFO:__main__:Loss: f-19.319664001464844
+INFO:__main__:Loss: f-19.385839462280273
+INFO:__main__:Loss: f-18.42789077758789
+INFO:__main__:Loss: f-18.205333709716797
+INFO:__main__:Loss: f-19.00362777709961
+INFO:__main__:Loss: f-17.903697967529297
+INFO:__main__:Loss: f-23.64995574951172
+INFO:__main__:Loss: f-19.83867073059082
+INFO:__main__:Loss: f-22.5577392578125
+INFO:__main__:Loss: f-23.212194442749023
+INFO:__main__:Loss: f-19.268070220947266
+INFO:__main__:Loss: f-17.9583683013916
+INFO:__main__:Loss: f-22.67646026611328
+INFO:__main__:Loss: f-22.49729347229004
+INFO:__main__:Loss: f-16.73189926147461
+INFO:__main__:Loss: f-14.486855506896973
+INFO:__main__:Loss: f-15.722640037536621
+INFO:__main__:Loss: f-18.344104766845703
+INFO:__main__:Loss: f-13.717541694641113
+INFO:__main__:Loss: f-16.264429092407227
+INFO:__main__:Loss: f-16.872053146362305
+INFO:__main__:Loss: f-15.379120826721191
+INFO:__main__:Loss: f-21.12201499938965
+INFO:__main__:Loss: f-17.227285385131836
+INFO:__main__:Loss: f-15.04391860961914
+INFO:__main__:Loss: f-15.830399513244629
+INFO:__main__:Loss: f-19.711286544799805
+INFO:__main__:Loss: f-13.995959281921387
+INFO:__main__:Loss: f-14.83470630645752
+INFO:__main__:Loss: f-16.18781280517578
+INFO:__main__:Loss: f-16.61760711669922
+INFO:__main__:Loss: f-20.988393783569336
+INFO:__main__:Loss: f-24.026216506958008
+INFO:__main__:Loss: f-17.177064895629883
+INFO:__main__:Loss: f-18.410417556762695
+INFO:__main__:Loss: f-14.78300952911377
+INFO:__main__:Loss: f-16.20261001586914
+INFO:__main__:Loss: f-18.902372360229492
+INFO:__main__:Loss: f-16.295352935791016
+INFO:__main__:Loss: f-14.772455215454102
+INFO:__main__:Loss: f-12.37264347076416
+INFO:__main__:Loss: f-16.704986572265625
+INFO:__main__:Loss: f-16.831769943237305
+INFO:__main__:Loss: f-13.294528007507324
+INFO:__main__:Loss: f-12.651304244995117
+INFO:__main__:Loss: f-12.272046089172363
+INFO:__main__:Loss: f-14.529219627380371
+INFO:__main__:Loss: f-15.652605056762695
+INFO:__main__:Loss: f-19.95505714416504
+INFO:__main__:Loss: f-20.77109718322754
+INFO:__main__:Loss: f-19.442846298217773
+INFO:__main__:Loss: f-17.15778160095215
+INFO:__main__:Loss: f-13.284600257873535
+INFO:__main__:Loss: f-15.101573944091797
+INFO:__main__:Loss: f-15.968141555786133
+INFO:__main__:Loss: f-13.543819427490234
+INFO:__main__:Loss: f-16.567665100097656
+INFO:__main__:Loss: f-14.603189468383789
+INFO:__main__:Loss: f-18.90804672241211
+INFO:__main__:Loss: f-21.32849884033203
+INFO:__main__:Loss: f-20.118152618408203
+INFO:__main__:Loss: f-17.156604766845703
+INFO:__main__:Loss: f-15.471492767333984
+INFO:__main__:Loss: f-12.380444526672363
+INFO:__main__:Loss: f-11.17859935760498
+INFO:__main__:Loss: f-17.30453872680664
+INFO:__main__:Loss: f-12.818811416625977
+INFO:__main__:Loss: f-15.205031394958496
+INFO:__main__:Loss: f-14.415566444396973
+INFO:__main__:Loss: f-15.370367050170898
+INFO:__main__:Loss: f-15.375515937805176
+INFO:__main__:Loss: f-12.450308799743652
+INFO:__main__:Loss: f-14.898509979248047
+INFO:__main__:Loss: f-14.355524063110352
+INFO:__main__:Loss: f-15.76777172088623
+INFO:__main__:Loss: f-17.85150718688965
+INFO:__main__:Loss: f-17.099512100219727
+INFO:__main__:Loss: f-18.69179344177246
+INFO:__main__:Loss: f-14.170575141906738
+INFO:__main__:Loss: f-16.111066818237305
+INFO:__main__:Loss: f-16.736337661743164
+INFO:__main__:Loss: f-16.767196655273438
+INFO:__main__:Loss: f-12.06610107421875
+INFO:__main__:Loss: f-12.073479652404785
+INFO:__main__:Loss: f-14.134503364562988
+INFO:__main__:Loss: f-16.55498504638672
+INFO:__main__:Loss: f-11.150450706481934
+INFO:__main__:Loss: f-13.50348949432373
+INFO:__main__:Loss: f-13.707259178161621
+INFO:__main__:Loss: f-10.838772773742676
+INFO:__main__:Loss: f-12.851591110229492
+INFO:__main__:Loss: f-14.557252883911133
+INFO:__main__:Loss: f-18.03502082824707
+INFO:__main__:Loss: f-1.7181553840637207
+INFO:__main__:Loss: f-19.56072425842285
+INFO:__main__:Loss: f-32.07038497924805
+INFO:__main__:Loss: f-33.7857780456543
+INFO:__main__:Loss: f-28.5434627532959
+INFO:__main__:Loss: f-32.43626022338867
+INFO:__main__:Loss: f-30.314420700073242
+INFO:__main__:Loss: f-25.358945846557617
+INFO:__main__:Loss: f-28.694990158081055
+INFO:__main__:Loss: f-26.720279693603516
+INFO:__main__:Loss: f-28.23676300048828
+INFO:__main__:Loss: f-28.830480575561523
+INFO:__main__:Loss: f-29.586294174194336
+INFO:__main__:Loss: f-31.647233963012695
+INFO:__main__:Loss: f-30.36636734008789
+INFO:__main__:Loss: f-28.01266860961914
+INFO:__main__:Loss: f-11.308696746826172
+INFO:__main__:Loss: f-6.550105571746826
+INFO:__main__:Loss: f-8.145417213439941
+INFO:__main__:Loss: f-9.417143821716309
+INFO:__main__:Loss: f-8.553831100463867
+INFO:__main__:Loss: f-6.156878471374512
+INFO:__main__:Loss: f-6.591826438903809
+INFO:__main__:Loss: f-7.315335750579834
+INFO:__main__:Loss: f-6.765950679779053
+INFO:__main__:Loss: f-5.2879638671875
+INFO:__main__:Loss: f-6.086334228515625
+INFO:__main__:Loss: f-5.164493083953857
+INFO:__main__:Loss: f-3.90944766998291
+INFO:__main__:Loss: f-4.2218241691589355
+INFO:__main__:Loss: f-5.42185115814209
+INFO:__main__:Loss: f-6.562659740447998
+INFO:__main__:Loss: f-7.979818820953369
+INFO:__main__:Loss: f-7.082047939300537
+INFO:__main__:Loss: f-6.106675148010254
+INFO:__main__:Loss: f-6.472233295440674
+INFO:__main__:Loss: f-3.734358549118042
+INFO:__main__:Loss: f-4.826498985290527
+INFO:__main__:Loss: f-5.617319583892822
+INFO:__main__:Loss: f-5.215652942657471
+INFO:__main__:Loss: f-5.232072830200195
+INFO:__main__:Loss: f-5.8263630867004395
+INFO:__main__:Loss: f-7.723085403442383
+INFO:__main__:Loss: f-5.243596076965332
+INFO:__main__:Loss: f-8.584054946899414
+INFO:__main__:Loss: f-8.235213279724121
+INFO:__main__:Loss: f-6.561798095703125
+INFO:__main__:Loss: f-5.342864990234375
+INFO:__main__:Loss: f-4.600428104400635
+INFO:__main__:Loss: f-7.133033275604248
+INFO:__main__:Loss: f-6.069639682769775
+INFO:__main__:Loss: f-6.361281871795654
+INFO:__main__:Loss: f-6.501059532165527
+INFO:__main__:Loss: f-6.45941162109375
+INFO:__main__:Loss: f-5.504429817199707
+INFO:__main__:Loss: f-4.965281963348389
+INFO:__main__:Loss: f-5.7162933349609375
+INFO:__main__:Loss: f-4.828883647918701
+INFO:__main__:Loss: f-6.9001054763793945
+INFO:__main__:Loss: f-4.89462947845459
+INFO:__main__:Loss: f-8.18638801574707
+INFO:__main__:Loss: f-6.684091091156006
+INFO:__main__:Loss: f-5.401148796081543
+INFO:__main__:Loss: f-6.195011615753174
+INFO:__main__:Loss: f-6.602987289428711
+INFO:__main__:Loss: f-5.19814395904541
+INFO:__main__:Loss: f-1.907030701637268
+INFO:__main__:Loss: f-6.3067121505737305
+INFO:__main__:Loss: f-3.5041098594665527
+INFO:__main__:Loss: f-4.506587505340576
+INFO:__main__:Loss: f-5.6314849853515625
+INFO:__main__:Loss: f-4.61774206161499
+INFO:__main__:Loss: f-2.2081429958343506
+INFO:__main__:Loss: f-4.6049017906188965
+INFO:__main__:Loss: f-3.350139617919922
+INFO:__main__:Loss: f-3.714503288269043
+INFO:__main__:Loss: f-3.147833824157715
+INFO:__main__:Loss: f-3.7368316650390625
+INFO:__main__:Loss: f-8.93673324584961
+INFO:__main__:Loss: f-8.901514053344727
+INFO:__main__:Loss: f-4.429506778717041
+INFO:__main__:Loss: f-4.009628772735596
+INFO:__main__:Loss: f-6.241412162780762
+INFO:__main__:Loss: f-2.2908291816711426
+INFO:__main__:Loss: f-5.066914081573486
+INFO:__main__:Loss: f-6.238696098327637
+INFO:__main__:Loss: f-6.650366306304932
+INFO:__main__:Loss: f-5.030881881713867
+INFO:__main__:Loss: f-5.934589862823486
+INFO:__main__:Loss: f-2.7393369674682617
+INFO:__main__:Loss: f-3.9945573806762695
+INFO:__main__:Loss: f-5.67608642578125
+INFO:__main__:Loss: f-4.28701639175415
+INFO:__main__:Loss: f-6.981427192687988
+INFO:__main__:Loss: f-8.631539344787598
+INFO:__main__:Loss: f-5.829943656921387
+INFO:__main__:Loss: f-3.021350622177124
+INFO:__main__:Loss: f-1.723809838294983
+INFO:__main__:Loss: f-3.3855295181274414
+INFO:__main__:Loss: f-2.6739845275878906
+INFO:__main__:Loss: f-0.24042749404907227
+INFO:__main__:Loss: f-0.22617679834365845
+INFO:__main__:Loss: f-1.49997878074646
+INFO:__main__:Loss: f-0.47991839051246643
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.1282763034105301
+INFO:__main__:Loss: f-0.7023943662643433
+INFO:__main__:Loss: f-0.5729513764381409
+INFO:__main__:Loss: f-1.2822080850601196
+INFO:__main__:Loss: f-1.7116695642471313
+INFO:__main__:Loss: f-0.8972133994102478
+INFO:__main__:Loss: f-1.7407945394515991
+INFO:__main__:Loss: f-3.0197062492370605
+INFO:__main__:Loss: f-1.1661393642425537
+INFO:__main__:Loss: f-1.9122949838638306
+INFO:__main__:Loss: f-5.576046943664551
+INFO:__main__:Loss: f-0.40876108407974243
+INFO:__main__:Loss: f-1.383027195930481
+INFO:__main__:Loss: f-1.4739021062850952
+INFO:__main__:Loss: f-1.7608356475830078
+INFO:__main__:Loss: f-1.0196285247802734
+INFO:__main__:Loss: f-3.2333805561065674
+INFO:__main__:Loss: f-1.5087460279464722
+INFO:__main__:Loss: f-2.4387810230255127
+INFO:__main__:Loss: f-0.8398112058639526
+INFO:__main__:Loss: f-0.1822962462902069
+INFO:__main__:Loss: f-0.9084741473197937
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.7607946991920471
+INFO:__main__:Loss: f-0.6628433465957642
+INFO:__main__:Loss: f-0.3967360854148865
+INFO:__main__:Loss: f-1.342024326324463
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.7484513521194458
+INFO:__main__:Loss: f-0.3658353388309479
+INFO:__main__:Loss: f-1.1335779428482056
+INFO:__main__:Loss: f-0.8879650235176086
+INFO:__main__:Loss: f-0.15475325286388397
+INFO:__main__:Loss: f-0.8217450976371765
+INFO:__main__:Loss: f-0.5533211827278137
+INFO:__main__:Loss: f-0.12778489291667938
+INFO:__main__:Loss: f-0.4647662341594696
+INFO:__main__:Loss: f-1.8150877952575684
+INFO:__main__:Loss: f-1.5769439935684204
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.8768380880355835
+INFO:__main__:Loss: f-1.9888670444488525
+INFO:__main__:Loss: f-1.394378662109375
+INFO:__main__:Loss: f-0.6642776727676392
+INFO:__main__:Loss: f-0.2821643054485321
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-1.0157887935638428
+INFO:__main__:Loss: f-0.9550265669822693
+INFO:__main__:Loss: f-0.6375939846038818
+INFO:__main__:Loss: f-1.455013632774353
+INFO:__main__:Loss: f-0.15399590134620667
+INFO:__main__:Loss: f-0.285347580909729
+INFO:__main__:Loss: f-0.21137872338294983
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.1749826967716217
+INFO:__main__:Loss: f-0.8814656734466553
+INFO:__main__:Loss: f-0.16985729336738586
+INFO:__main__:Loss: f-1.1071950197219849
+INFO:__main__:Loss: f-1.4701199531555176
+INFO:__main__:Loss: f-0.9324064254760742
+INFO:__main__:Loss: f-0.17054660618305206
+INFO:__main__:Loss: f-1.3608324527740479
+INFO:__main__:Loss: f-0.21180610358715057
+INFO:__main__:Loss: f-0.725092351436615
+INFO:__main__:Loss: f-0.2542356550693512
+INFO:__main__:Loss: f-0.7595414519309998
+INFO:__main__:Loss: f-0.15425549447536469
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.9652704000473022
+INFO:__main__:Loss: f-1.049847960472107
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.22328297793865204
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.5802646279335022
+INFO:__main__:Loss: f-0.6203412413597107
+INFO:__main__:Loss: f-0.29712754487991333
+INFO:__main__:Loss: f-0.5946028232574463
+INFO:__main__:Loss: f-0.33834218978881836
+INFO:__main__:Loss: f-0.16967108845710754
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-1.1360790729522705
+INFO:__main__:Loss: f-1.0831716060638428
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-0.39659732580184937
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-1.3024264574050903
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-12.759160995483398
+INFO:__main__:Loss: f-16.812219619750977
+INFO:__main__:Loss: f-37.20439529418945
+INFO:__main__:Loss: f-21.32016372680664
+INFO:__main__:Loss: f-30.225370407104492
+INFO:__main__:Loss: f-30.52813720703125
+INFO:__main__:Loss: f-20.81723976135254
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-2.5689897537231445
+INFO:__main__:Loss: f-16.593040466308594
+INFO:__main__:Loss: f-12.133453369140625
+INFO:__main__:Loss: f-17.917381286621094
+INFO:__main__:Loss: f-14.098892211914062
+INFO:__main__:Loss: f-34.60792541503906
+INFO:__main__:Loss: f-29.531455993652344
+INFO:__main__:Loss: f-31.318729400634766
+INFO:__main__:Loss: f-32.038902282714844
+INFO:__main__:Loss: f-17.97557830810547
+INFO:__main__:Loss: f-18.79237174987793
+INFO:__main__:Loss: f-12.917242050170898
+INFO:__main__:Loss: f-20.24211883544922
+INFO:__main__:Loss: f-35.338897705078125
+INFO:__main__:Loss: f-15.09760856628418
+INFO:__main__:Loss: f-27.43061065673828
+INFO:__main__:Loss: f-38.62689971923828
+INFO:__main__:Loss: f-22.478235244750977
+INFO:__main__:Loss: f-16.309123992919922
+INFO:__main__:Loss: f-13.36742877960205
+INFO:__main__:Loss: f-21.154508590698242
+INFO:__main__:Loss: f-8.679201126098633
+INFO:__main__:Loss: f-11.954256057739258
+INFO:__main__:Loss: f-12.010592460632324
+INFO:__main__:Loss: f-10.068841934204102
+INFO:__main__:Loss: f-2.710517644882202
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-3.5138843059539795
+INFO:__main__:Loss: f-4.1761322021484375
+INFO:__main__:Loss: f-8.526338577270508
+INFO:__main__:Loss: f-18.64208984375
+INFO:__main__:Loss: f-11.743138313293457
+INFO:__main__:Loss: f-20.017480850219727
+INFO:__main__:Loss: f-10.364570617675781
+INFO:__main__:Loss: f-32.88190841674805
+INFO:__main__:Loss: f-9.64198112487793
+INFO:__main__:Loss: f-21.78264617919922
+INFO:__main__:Loss: f-18.208087921142578
+INFO:__main__:Loss: f-8.794230461120605
+INFO:__main__:Loss: f-2.956697463989258
+INFO:__main__:Loss: f-17.91219139099121
+INFO:__main__:Loss: f-19.738365173339844
+INFO:__main__:Loss: f-13.33901596069336
+INFO:__main__:Loss: f-11.19394588470459
+INFO:__main__:Loss: f-5.598482608795166
+INFO:__main__:Loss: f-8.408735275268555
+INFO:__main__:Loss: f-26.586380004882812
+INFO:__main__:Loss: f-15.075355529785156
+INFO:__main__:Loss: f-16.297624588012695
+INFO:__main__:Loss: f-1.6335303783416748
+INFO:__main__:Loss: f-11.261289596557617
+INFO:__main__:Loss: f-10.867259979248047
+INFO:__main__:Loss: f-9.508386611938477
+INFO:__main__:Loss: f-33.62129592895508
+INFO:__main__:Loss: f-38.407752990722656
+INFO:__main__:Loss: f-7.78863525390625
+INFO:__main__:Loss: f-11.789667129516602
+INFO:__main__:Loss: f-12.074466705322266
+INFO:__main__:Loss: f-20.927627563476562
+INFO:__main__:Loss: f-16.52126693725586
+INFO:__main__:Loss: f-5.801365852355957
+INFO:__main__:Loss: f-12.98528003692627
+INFO:__main__:Loss: f-10.234318733215332
+INFO:__main__:Loss: f-25.10083770751953
+INFO:__main__:Loss: f-14.126823425292969
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-8.38457202911377
+INFO:__main__:Loss: f-17.668109893798828
+INFO:__main__:Loss: f-21.909591674804688
+INFO:__main__:Loss: f-18.86250877380371
+INFO:__main__:Loss: f-18.334381103515625
+INFO:__main__:Loss: f-21.813785552978516
+INFO:__main__:Loss: f-36.86659240722656
+INFO:__main__:Loss: f-15.395027160644531
+INFO:__main__:Loss: f-5.6165242195129395
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-5.505746364593506
+INFO:__main__:Loss: f-8.0200777053833
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-13.808425903320312
+INFO:__main__:Loss: f-24.24370002746582
+INFO:__main__:Loss: f-7.580167770385742
+INFO:__main__:Loss: f-24.193622589111328
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-15.855755805969238
+INFO:__main__:Loss: f-20.40532684326172
+INFO:__main__:Loss: f-13.566195487976074
+INFO:__main__:Loss: f-5.532309532165527
+INFO:__main__:Loss: f-9.419654846191406
+INFO:__main__:Loss: f-35.03828048706055
+INFO:__main__:Loss: f-34.329017639160156
+INFO:__main__:Loss: f-36.94935607910156
+INFO:__main__:Loss: f-37.130043029785156
+INFO:__main__:Loss: f-25.372520446777344
+INFO:__main__:Loss: f-26.78473663330078
+INFO:__main__:Loss: f-18.88128662109375
+INFO:__main__:Loss: f-15.987496376037598
+INFO:__main__:Loss: f-35.39678955078125
+INFO:__main__:Loss: f-32.67897033691406
+INFO:__main__:Loss: f-27.2034912109375
+INFO:__main__:Loss: f-18.779664993286133
+INFO:__main__:Loss: f-20.582778930664062
+INFO:__main__:Loss: f-31.12928581237793
+INFO:__main__:Loss: f-10.398894309997559
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-13.425054550170898
+INFO:__main__:Loss: f-14.916561126708984
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-22.24180793762207
+INFO:__main__:Loss: f-20.123437881469727
+INFO:__main__:Loss: f-29.213172912597656
+INFO:__main__:Loss: f-7.970142364501953
+INFO:__main__:Loss: f-11.188616752624512
+INFO:__main__:Loss: f-2.1285202503204346
+INFO:__main__:Loss: f-22.49680519104004
+INFO:__main__:Loss: f-27.584291458129883
+INFO:__main__:Loss: f-30.541528701782227
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-26.644554138183594
+INFO:__main__:Loss: f-39.735755920410156
+INFO:__main__:Loss: f-35.480430603027344
+INFO:__main__:Loss: f-20.179224014282227
+INFO:__main__:Loss: f-6.151546478271484
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-2.9157841205596924
+INFO:__main__:Loss: f-27.73193359375
+INFO:__main__:Loss: f-10.755498886108398
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-10.28872299194336
+INFO:__main__:Loss: f-19.479598999023438
+INFO:__main__:Loss: f-23.65123748779297
+INFO:__main__:Loss: f-41.01948928833008
+INFO:__main__:Loss: f-17.98280906677246
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-16.059249877929688
+INFO:__main__:Loss: f-29.590808868408203
+INFO:__main__:Loss: f-16.807628631591797
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-18.814929962158203
+INFO:__main__:Loss: f-2.634326457977295
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f-14.965936660766602
+INFO:__main__:Loss: f-11.896194458007812
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+INFO:__main__:Loss: f0.0
+on 0: INFO:__main__:Loss: f0.0
+on 1: INFO:__main__:Loss: f-5.103033542633057
+on 2: INFO:__main__:Loss: f-23.904590606689453
+on 3: INFO:__main__:Loss: f-7.009044170379639
+on 4: INFO:__main__:Loss: f-13.647689819335938
+on 5: INFO:__main__:Loss: f-36.638763427734375
+on 6: INFO:__main__:Loss: f-12.617664337158203
+on 7: INFO:__main__:Loss: f-33.23422622680664
+on 8: INFO:__main__:Loss: f-34.513954162597656
+on 9: INFO:__main__:Loss: f-17.872655868530273
+on 10: INFO:__main__:Loss: f-38.52058410644531
+on 11: INFO:__main__:Loss: f-27.894943237304688
+on 12: INFO:__main__:Loss: f-26.237205505371094
+on 13: INFO:__main__:Loss: f-35.44611358642578
+on 14: INFO:__main__:Loss: f-32.803466796875
+on 15: INFO:__main__:Loss: f-11.256292343139648
+on 16: INFO:__main__:Loss: f-27.002487182617188
+on 17: INFO:__main__:Loss: f-10.524225234985352
+on 18: INFO:__main__:Loss: f-28.577434539794922
+on 19: INFO:__main__:Loss: f-18.925283432006836
+on 20: INFO:__main__:Loss: f-3.1648755073547363
+on 21: INFO:__main__:Loss: f-13.22972297668457
+on 22: INFO:__main__:Loss: f-10.937284469604492
+on 23: INFO:__main__:Loss: f-13.000961303710938
+on 24: INFO:__main__:Loss: f-9.660920143127441
+on 25: INFO:__main__:Loss: f-34.115966796875
+on 26: INFO:__main__:Loss: f-19.715932846069336
+on 27: INFO:__main__:Loss: f-24.46501922607422
+on 28: INFO:__main__:Loss: f-29.194957733154297
+on 29: INFO:__main__:Loss: f-14.712156295776367
+on 30: INFO:__main__:Loss: f-21.723379135131836
+on 31: INFO:__main__:Loss: f-13.349189758300781
+on 32: INFO:__main__:Loss: f-7.427968502044678
+on 33: INFO:__main__:Loss: f-5.24734354019165
+on 34: INFO:__main__:Loss: f-18.152587890625
+on 35: INFO:__main__:Loss: f-4.274717330932617
+on 36: INFO:__main__:Loss: f-3.9894981384277344
+on 37: INFO:__main__:Loss: f-5.655684947967529
+on 38: INFO:__main__:Loss: f-11.486370086669922
+on 39: INFO:__main__:Loss: f-3.6429412364959717
+on 40: INFO:__main__:Loss: f-25.15355110168457
+on 41: INFO:__main__:Loss: f-36.10026550292969
+on 42: INFO:__main__:Loss: f-31.289596557617188
+on 43: INFO:__main__:Loss: f-36.251121520996094
+on 44: INFO:__main__:Loss: f-31.396894454956055
+on 45: INFO:__main__:Loss: f-26.99631690979004
+on 46: INFO:__main__:Loss: f-20.860454559326172
+on 47: INFO:__main__:Loss: f-26.1970157623291
+on 48: INFO:__main__:Loss: f-15.328777313232422
+on 49: INFO:__main__:Loss: f-20.604944229125977
+on 50: INFO:__main__:Loss: f-21.684600830078125
+on 51: INFO:__main__:Loss: f-29.74612808227539
+on 52: INFO:__main__:Loss: f-21.543411254882812
+on 53: INFO:__main__:Loss: f-10.970412254333496
+on 54: INFO:__main__:Loss: f-20.00652503967285
+on 55: INFO:__main__:Loss: f-19.468698501586914
+on 56: INFO:__main__:Loss: f-11.732133865356445
+on 57: INFO:__main__:Loss: f-37.222190856933594
+on 58: INFO:__main__:Loss: f-24.825204849243164
+on 59: INFO:__main__:Loss: f-40.39195251464844
+on 60: INFO:__main__:Loss: f-14.16048526763916
+on 61: INFO:__main__:Loss: f-11.667461395263672
+on 62: INFO:__main__:Loss: f-14.35004711151123
+on 63: INFO:__main__:Loss: f-25.57393455505371
+on 64: INFO:__main__:Loss: f-15.524616241455078
+on 65: INFO:__main__:Loss: f-28.07724952697754
+on 66: INFO:__main__:Loss: f-42.44831466674805
+on 67: INFO:__main__:Loss: f-28.374412536621094
+on 68: INFO:__main__:Loss: f-8.753416061401367
+on 69: INFO:__main__:Loss: f-21.584217071533203
+on 70: INFO:__main__:Loss: f-29.028579711914062
+on 71: INFO:__main__:Loss: f-16.702117919921875
+on 72: INFO:__main__:Loss: f-19.94264030456543
+on 73: INFO:__main__:Loss: f-21.685606002807617
+on 74: INFO:__main__:Loss: f-17.63235855102539
+on 75: INFO:__main__:Loss: f-19.686607360839844
+on 76: INFO:__main__:Loss: f-35.402156829833984
+on 77: INFO:__main__:Loss: f-25.64092254638672
+on 78: INFO:__main__:Loss: f-31.281641006469727
+on 79: INFO:__main__:Loss: f-18.439109802246094
+on 80: INFO:__main__:Loss: f-25.957494735717773
+on 81: INFO:__main__:Loss: f-25.999073028564453
+on 82: INFO:__main__:Loss: f-46.235111236572266
+on 83: INFO:__main__:Loss: f-27.68478012084961
+on 84: INFO:__main__:Loss: f-20.209819793701172
+on 85: INFO:__main__:Loss: f-5.342822074890137
+on 86: INFO:__main__:Loss: f-18.343090057373047
+on 87: INFO:__main__:Loss: f-8.729103088378906
+on 88: INFO:__main__:Loss: f-6.2679595947265625
+on 89: INFO:__main__:Loss: f-4.512941360473633
+on 90: INFO:__main__:Loss: f-3.191124677658081
+on 91: INFO:__main__:Loss: f-25.16936492919922
+on 92: INFO:__main__:Loss: f-31.85057830810547
+on 93: INFO:__main__:Loss: f-29.340457916259766
+on 94: INFO:__main__:Loss: f-6.508751392364502
+on 95: INFO:__main__:Loss: f0.0
+on 96: INFO:__main__:Loss: f-8.582494735717773
+on 97: INFO:__main__:Loss: f-24.521615982055664
+on 98: INFO:__main__:Loss: f-18.793209075927734
+on 99: INFO:__main__:Loss: f-12.511119842529297
+on 0: INFO:__main__:Loss: f0.0
+on 0: INFO:__main__:Loss: f0.0
+on 0: INFO:__main__:Loss: f0.0
+on 1: INFO:__main__:Loss: f0.0
+on 2: INFO:__main__:Loss: f0.0
+on 3: INFO:__main__:Loss: f0.0
+on 4: INFO:__main__:Loss: f0.0
+on 5: INFO:__main__:Loss: f0.0
+on 6: INFO:__main__:Loss: f0.0
+on 7: INFO:__main__:Loss: f0.0
+on 8: INFO:__main__:Loss: f0.0
+on 9: INFO:__main__:Loss: f0.0
+on 10: INFO:__main__:Loss: f0.0
+on 11: INFO:__main__:Loss: f0.0
+on 12: INFO:__main__:Loss: f0.0
+on 13: INFO:__main__:Loss: f0.0
+on 14: INFO:__main__:Loss: f0.0
+on 15: INFO:__main__:Loss: f0.0
+on 16: INFO:__main__:Loss: f0.0
+on 17: INFO:__main__:Loss: f0.0
+on 18: INFO:__main__:Loss: f0.0
+on 19: INFO:__main__:Loss: f0.0
+on 20: INFO:__main__:Loss: f0.0
+on 21: INFO:__main__:Loss: f0.0
+on 22: INFO:__main__:Loss: f0.0
+on 23: INFO:__main__:Loss: f0.0
+on 24: INFO:__main__:Loss: f0.0
+on 25: INFO:__main__:Loss: f0.0
+on 26: INFO:__main__:Loss: f0.0
+on 27: INFO:__main__:Loss: f0.0
+on 28: INFO:__main__:Loss: f0.0
+on 29: INFO:__main__:Loss: f0.0
+on 30: INFO:__main__:Loss: f0.0
+on 31: INFO:__main__:Loss: f0.0
+on 32: INFO:__main__:Loss: f0.0
+on 33: INFO:__main__:Loss: f0.0
+on 34: INFO:__main__:Loss: f0.0
+on 35: INFO:__main__:Loss: f0.0
+on 36: INFO:__main__:Loss: f0.0
+on 37: INFO:__main__:Loss: f0.0
+on 38: INFO:__main__:Loss: f0.0
+on 39: INFO:__main__:Loss: f0.0
+on 40: INFO:__main__:Loss: f0.0
+on 41: INFO:__main__:Loss: f0.0
+on 42: INFO:__main__:Loss: f0.0
+on 43: INFO:__main__:Loss: f0.0
+on 44: INFO:__main__:Loss: f0.0
+on 45: INFO:__main__:Loss: f0.0
+on 46: INFO:__main__:Loss: f0.0
+on 47: INFO:__main__:Loss: f0.0
+on 48: INFO:__main__:Loss: f0.0
+on 49: INFO:__main__:Loss: f0.0
+on 50: INFO:__main__:Loss: f0.0
+on 51: INFO:__main__:Loss: f0.0
+on 52: INFO:__main__:Loss: f0.0
+on 53: INFO:__main__:Loss: f0.0
+on 54: INFO:__main__:Loss: f0.0
+on 55: INFO:__main__:Loss: f0.0
+on 56: INFO:__main__:Loss: f0.0
+on 57: INFO:__main__:Loss: f0.0
+on 58: INFO:__main__:Loss: f0.0
+on 59: INFO:__main__:Loss: f0.0
+on 60: INFO:__main__:Loss: f0.0
+on 61: INFO:__main__:Loss: f0.0
+on 62: INFO:__main__:Loss: f0.0
+on 63: INFO:__main__:Loss: f0.0
+on 64: INFO:__main__:Loss: f0.0
+on 65: INFO:__main__:Loss: f0.0
+on 66: INFO:__main__:Loss: f0.0
+on 67: INFO:__main__:Loss: f0.0
+on 68: INFO:__main__:Loss: f0.0
+on 69: INFO:__main__:Loss: f0.0
+on 70: INFO:__main__:Loss: f0.0
+on 71: INFO:__main__:Loss: f0.0
+on 72: INFO:__main__:Loss: f0.0
+on 73: INFO:__main__:Loss: f0.0
+on 74: INFO:__main__:Loss: f0.0
+on 75: INFO:__main__:Loss: f0.0
+on 76: INFO:__main__:Loss: f0.0
+on 77: INFO:__main__:Loss: f0.0
+on 78: INFO:__main__:Loss: f0.0
+on 79: INFO:__main__:Loss: f0.0
+on 80: INFO:__main__:Loss: f0.0
+on 81: INFO:__main__:Loss: f0.0
+on 82: INFO:__main__:Loss: f0.0
+on 83: INFO:__main__:Loss: f0.0
+on 84: INFO:__main__:Loss: f0.0
+on 85: INFO:__main__:Loss: f0.0
+on 86: INFO:__main__:Loss: f0.0
+on 87: INFO:__main__:Loss: f0.0
+on 88: INFO:__main__:Loss: f0.0
+on 89: INFO:__main__:Loss: f0.0
+on 90: INFO:__main__:Loss: f0.0
+on 91: INFO:__main__:Loss: f0.0
+on 92: INFO:__main__:Loss: f0.0
+on 93: INFO:__main__:Loss: f0.0
+on 94: INFO:__main__:Loss: f0.0
+on 95: INFO:__main__:Loss: f0.0
+on 96: INFO:__main__:Loss: f0.0
+on 97: INFO:__main__:Loss: f0.0
+on 98: INFO:__main__:Loss: f0.0
+on 99: INFO:__main__:Loss: f0.0
+on 0: INFO:__main__:Loss: f0.0
+on 1: INFO:__main__:Loss: f-2.1053807735443115
+on 2: INFO:__main__:Loss: f0.0
+on 3: INFO:__main__:Loss: f-2.3265976905822754
+on 4: INFO:__main__:Loss: f-7.425431251525879
+on 5: INFO:__main__:Loss: f0.0
+on 6: INFO:__main__:Loss: f-2.7303903102874756
+on 7: INFO:__main__:Loss: f-7.456249237060547
+on 8: INFO:__main__:Loss: f0.0
+on 9: INFO:__main__:Loss: f0.0
+on 10: INFO:__main__:Loss: f-2.730942487716675
+on 11: INFO:__main__:Loss: f0.0
+on 12: INFO:__main__:Loss: f0.0
+on 13: INFO:__main__:Loss: f-3.7883384227752686
+on 14: INFO:__main__:Loss: f0.0
+on 15: INFO:__main__:Loss: f0.0
+on 16: INFO:__main__:Loss: f0.0
+on 17: INFO:__main__:Loss: f0.0
+on 18: INFO:__main__:Loss: f0.0
+on 19: INFO:__main__:Loss: f0.0
+on 20: INFO:__main__:Loss: f0.0
+on 21: INFO:__main__:Loss: f0.0
+on 22: INFO:__main__:Loss: f0.0
+on 23: INFO:__main__:Loss: f0.0
+on 24: INFO:__main__:Loss: f0.0
+on 25: INFO:__main__:Loss: f-10.213533401489258
+on 26: INFO:__main__:Loss: f0.0
+on 27: INFO:__main__:Loss: f0.0
+on 28: INFO:__main__:Loss: f0.0
+on 29: INFO:__main__:Loss: f0.0
+on 30: INFO:__main__:Loss: f0.0
+on 31: INFO:__main__:Loss: f0.0
+on 32: INFO:__main__:Loss: f0.0
+on 33: INFO:__main__:Loss: f0.0
+on 34: INFO:__main__:Loss: f-4.30976676940918
+on 35: INFO:__main__:Loss: f-7.776198387145996
+on 36: INFO:__main__:Loss: f0.0
+on 37: INFO:__main__:Loss: f0.0
+on 38: INFO:__main__:Loss: f0.0
+on 39: INFO:__main__:Loss: f0.0
+on 40: INFO:__main__:Loss: f0.0
+on 41: INFO:__main__:Loss: f0.0
+on 42: INFO:__main__:Loss: f0.0
+on 43: INFO:__main__:Loss: f0.0
+on 44: INFO:__main__:Loss: f0.0
+on 45: INFO:__main__:Loss: f0.0
+on 46: INFO:__main__:Loss: f-5.843649864196777
+on 47: INFO:__main__:Loss: f0.0
+on 48: INFO:__main__:Loss: f0.0
+on 49: INFO:__main__:Loss: f-5.89340877532959
+on 50: INFO:__main__:Loss: f0.0
+on 51: INFO:__main__:Loss: f0.0
+on 52: INFO:__main__:Loss: f-3.8249526023864746
+on 53: INFO:__main__:Loss: f0.0
+on 54: INFO:__main__:Loss: f0.0
+on 55: INFO:__main__:Loss: f-5.744815349578857
+on 56: INFO:__main__:Loss: f-2.34798002243042
+on 57: INFO:__main__:Loss: f0.0
+on 58: INFO:__main__:Loss: f0.0
+on 59: INFO:__main__:Loss: f0.0
+on 60: INFO:__main__:Loss: f0.0
+on 61: INFO:__main__:Loss: f0.0
+on 62: INFO:__main__:Loss: f0.0
+on 63: INFO:__main__:Loss: f0.0
+on 64: INFO:__main__:Loss: f0.0
+on 65: INFO:__main__:Loss: f-2.517209053039551
+on 66: INFO:__main__:Loss: f-2.7317042350769043
+on 67: INFO:__main__:Loss: f0.0
+on 68: INFO:__main__:Loss: f0.0
+on 69: INFO:__main__:Loss: f0.0
+on 70: INFO:__main__:Loss: f-2.5174200534820557
+on 71: INFO:__main__:Loss: f0.0
+on 72: INFO:__main__:Loss: f0.0
+on 73: INFO:__main__:Loss: f0.0
+on 74: INFO:__main__:Loss: f-4.276352882385254
+on 75: INFO:__main__:Loss: f0.0
+on 76: INFO:__main__:Loss: f0.0
+on 77: INFO:__main__:Loss: f-8.112310409545898
+on 78: INFO:__main__:Loss: f-5.9241204261779785
+on 79: INFO:__main__:Loss: f-1.7615392208099365
+on 80: INFO:__main__:Loss: f0.0
+on 81: INFO:__main__:Loss: f-4.647808074951172
+on 82: INFO:__main__:Loss: f0.0
+on 83: INFO:__main__:Loss: f0.0
+on 84: INFO:__main__:Loss: f0.0
+on 85: INFO:__main__:Loss: f0.0
+on 86: INFO:__main__:Loss: f0.0
+on 87: INFO:__main__:Loss: f0.0
+on 88: INFO:__main__:Loss: f0.0
+on 89: INFO:__main__:Loss: f0.0
+on 90: INFO:__main__:Loss: f0.0
+on 91: INFO:__main__:Loss: f0.0
+on 92: INFO:__main__:Loss: f0.0
+on 93: INFO:__main__:Loss: f-2.360659599304199
+on 94: INFO:__main__:Loss: f-1.7792072296142578
+on 95: INFO:__main__:Loss: f-4.305999755859375
+on 96: INFO:__main__:Loss: f0.0
+on 97: INFO:__main__:Loss: f0.0
+on 98: INFO:__main__:Loss: f-2.5673558712005615
+on 99: INFO:__main__:Loss: f-8.59101676940918
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
+INFO:__main__:Using tracking URI: http://localhost:5000
