@@ -126,8 +126,6 @@ class Rollout:
     done: Tensor
     log_probs: Tensor
     value: Tensor
-    reward_to_go: Tensor
-    advantage: Tensor
 
 
 class RolloutBuffer:
@@ -137,12 +135,6 @@ class RolloutBuffer:
 
     def store(self, obs, action, reward, value, log_probs, done):
 
-        rtg = reward + self.gamma * (
-            self.buffer[-1].reward_to_go if self.buffer else torch.zeros_like(reward)
-        )
-
-        advantage = rtg - value
-
         self.buffer.append(
             Rollout(
                 obs=obs,
@@ -151,10 +143,17 @@ class RolloutBuffer:
                 done=done,
                 log_probs=log_probs,
                 value=value,
-                reward_to_go=rtg,
-                advantage=advantage,
             )
         )
+
+    def reward_to_go(self, horizon):
+        trunc_buf = self.buffer[:horizon]
+        rtgs = [torch.zeros_like(buf.reward) for buf in trunc_buf]
+        for i in range(len(trunc_buf)):
+            rtgs[-i - 1] = trunc_buf[-i - 1].reward + (
+                self.gamma * rtgs[-i] if i > 0 else 0
+            )
+        return rtgs
 
 
 def once():
