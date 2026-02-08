@@ -10,11 +10,20 @@ Rules:
 
 ---
 
+## 🏷️ 2026-02-09
+
+- [ ] Convert vector env boundaries to Torch tensors (`obs`, `actions`, `rewards`, `done` masks)
+- [ ] Fix GAE/value tensor shapes (`values` should include bootstrap value at `t+1`)
+- [ ] Implement critic target as `returns = advantages + values[:-1]` and MSE value loss
+- [ ] Decide and apply terminal/truncation bootstrap policy consistently in delta/GAE
+- [ ] Add a smoke test for `gym.make("LineWorld")` and `gym.make_vec(...)` step/reset loop
+- [ ] Run a short sanity training run (200-1000 steps) and log/check return/value/entropy trends
+
 ## 🏷️ 2026-02-08
 
-- [ ] Convert `LineWorld` to a Gymnasium-compatible env class (`reset`/`step` API)
-- [ ] Add `observation_space` and `action_space` definitions for `LineWorld`
-- [ ] Return Gymnasium step tuple: `(obs, reward, terminated, truncated, info)`
+- [x] Convert `LineWorld` to a Gymnasium-compatible env class (`reset`/`step` API)
+- [x] Add `observation_space` and `action_space` definitions for `LineWorld`
+- [x] Return Gymnasium step tuple: `(obs, reward, terminated, truncated, info)`
 - [ ] Update training loop to consume Gymnasium outputs (`terminated`/`truncated`)
 - [ ] Add a short smoke test to verify Gymnasium env interaction works end-to-end
 

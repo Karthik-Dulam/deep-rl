@@ -12,3 +12,6 @@ wheels/
 mlruns
 mlruns_artifact/
 mlruns.db
+log
+*.log
+data

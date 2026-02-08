@@ -1,18 +1,17 @@
-from collections.abc import Iterator
 import logging
 from contextlib import contextmanager
 from dataclasses import asdict, dataclass
 from logging import getLogger
-from typing import Protocol
+from typing import Any
 
 import dotenv
+import gymnasium as gym
 import mlflow
 import torch
 import typer
 from alive_progress import alive_it
-from torch import Tensor, nn, softmax, zeros
+from torch import Tensor, nn, softmax
 from torch.distributions import Categorical
-from torch.nn.functional import one_hot
 from torch.optim import SGD, Optimizer
 
 dotenv.load_dotenv(override=True)
@@ -78,18 +77,6 @@ class MLPOut(nn.Module):
         return self.linear_out(self.mlp(x))
 
 
-class Environment(Protocol):
-    def reset(self, n_rollouts): ...
-
-    def transition(self, action) -> tuple[Tensor, Tensor]: ...
-
-    def get_obs(self) -> Tensor: ...
-
-    def get_history(self) -> History: ...
-
-    def state_it(self) -> list | Iterator: ...
-
-
 class NNPolicy(nn.Module):
     def __init__(self, net, temp=1.0):
         super().__init__()
@@ -124,41 +111,34 @@ def entropy(probs):
 @dataclass
 class Step:
     obs: Tensor
-    action: Tensor | int | str
-    reward: Tensor
-    done: Tensor
+    actions: Tensor | int | str
+    rewards: Tensor
+    values: Tensor
     log_probs: Tensor
-    value: Tensor
+    terminations: Tensor
+    truncations: Tensor
 
 
 class RolloutBuffer:
     def __init__(self) -> None:
         self.buffer: list[Step] = []
+        self.last_value = None
         # self.gamma = gamma
 
-    def store(self, obs, action, reward, value, log_probs, done):
-
+    def store(
+        self, obs, actions, rewards, values, log_probs, terminations, truncations
+    ):
         self.buffer.append(
             Step(
                 obs=obs,
-                action=action,
-                reward=reward,
-                done=done,
+                actions=actions,
+                rewards=rewards,
+                values=values,
                 log_probs=log_probs,
-                value=value,
+                terminations=terminations,
+                truncations=truncations,
             )
         )
-
-    #
-    # def reward_to_go(self, horizon):
-    #     trunc_buf = self.buffer[:horizon]
-    #     rtgs = [torch.zeros_like(buf.reward) for buf in trunc_buf]
-    #     for i in range(len(trunc_buf)):
-    #         rtgs[-i - 1] = trunc_buf[-i - 1].reward + (
-    #             self.gamma * rtgs[-i] if i > 0 else 0
-    #         )
-    #     return rtgs
-    #
 
 
 def once():
@@ -216,30 +196,35 @@ class TwinPolVal(nn.Module):
 
 def policy_gradient_algo(
     polval: TwinPolVal,
-    env: Environment,
+    env: str,
     n_rollouts: int,
     horizon: int,
     n_steps: int,
     gamma: float,
+    lam: float,
     optimizer: Optimizer,
     log_every: int,
     trace_every: int,
     use_mlflow: bool = True,
 ):
+    envs = gym.make_vec(
+        env, n_rollouts, max_episode_steps=20, vectorization_mode="async"
+    )
+    obs, _ = envs.reset()
+    obs = torch.as_tensor(obs)
+
     for i in alive_it(range(n_steps)):
         optimizer.zero_grad()
-        env.reset(n_rollouts)
         rollout_buffer = RolloutBuffer()
         entropy_acc = []
         for _ in range(horizon):  # loop over time
-            obs = env.get_obs()
             logits, actions, log_probs, value = polval(obs)
             value = value.flatten(0)
             assert value.shape == torch.Size((n_rollouts,))
             with torch.no_grad():
-
-                reward, done = env.transition(actions)  # n_rollouts
-                assert reward.shape == torch.Size([n_rollouts])
+                obs, rewards, terminations, truncations, _ = envs.step(actions)
+                obs = torch.as_tensor(obs)
+                assert rewards.shape == torch.Size([n_rollouts])
 
                 probs = softmax(logits, -1)
                 ents = entropy(probs)  # n_rollouts
@@ -248,45 +233,49 @@ def policy_gradient_algo(
 
                 rollout_buffer.store(
                     obs=obs,
-                    action=actions,
-                    reward=reward,
-                    done=done,
+                    actions=actions,
+                    rewards=rewards,
+                    values=value,
                     log_probs=log_probs,
-                    value=value,
+                    terminations=terminations,
+                    truncations=truncations,
                 )
+        with torch.no_grad():
+            rollout_buffer.last_value = polval.value(obs)
 
         buf = rollout_buffer.buffer
-        rewards = torch.stack([s.reward for s in buf], dim=1)
-        log_probs = torch.stack([s.log_probs for s in buf], dim=1)
-        values = torch.stack([s.value for s in buf], dim=1)
-        dones = torch.stack([s.done for s in buf], dim=1)
+        rewards = torch.stack([s.rewards for s in buf])
+        log_probs = torch.stack([s.log_probs for s in buf])
+        values = torch.stack([s.values for s in buf] + [rollout_buffer.last_value])
+        terminations = torch.stack([s.terminations for s in buf])
+        truncations = torch.stack([s.truncations for s in buf])
 
-        assert rewards.shape == torch.Size((n_rollouts, horizon))
-        assert log_probs.shape == torch.Size((n_rollouts, horizon))
-        assert values.shape == torch.Size((n_rollouts, horizon))
+        assert rewards.shape == torch.Size((horizon, n_rollouts))
+        assert log_probs.shape == torch.Size((horizon, n_rollouts))
+        assert values.shape == torch.Size((horizon + 1, n_rollouts))
 
-        if gamma == 0:
-            rtgs = rewards
-        else:
-            pow_t = gamma ** torch.arange(horizon)
-            weighted = rewards * pow_t
-            prefix_sums = weighted.cumsum(dim=1)
-            rtgs = (weighted + prefix_sums[:, -1:] - prefix_sums) / pow_t
-        advantages = rtgs - values
+        advantages = torch.zeros(horizon, n_rollouts)
+        gae = 0
+        for t in reversed(range(horizon)):
+            delta_t = (
+                rewards[t] + gamma * (1 - terminations[t]) * values[t + 1] - values[t]
+            )
+            gae = delta_t + lam * gamma * gae
+            advantages[t] = gae
+
         loss_pol = -(log_probs * advantages.detach()).mean()
-        loss_val = torch.norm(advantages)
+        loss_val = advantages.pow(2).mean()
         loss = loss_pol + loss_val
         loss.backward()
 
         with torch.no_grad():
             entropies = torch.cat(entropy_acc, 0)
             if i % log_every == 0 and use_mlflow:
-
                 returns = sum(
-                    (buf.reward for buf in rollout_buffer.buffer),
+                    (buf.rewards for buf in rollout_buffer.buffer),
                     torch.zeros(n_rollouts),
                 )
-                value = rollout_buffer.buffer[0].value
+                value = rollout_buffer.buffer[0].values
                 mlflow.log_metrics(  # type: ignore
                     {
                         "loss/total": loss.item(),
@@ -303,16 +292,12 @@ def policy_gradient_algo(
                 )
 
             if i % trace_every == 0 and use_mlflow:
-                history = env.get_history()
-                value_fn = [polval.value(s.view(1, -1)).item() for s in env.state_it()]
-                state_history = [str(x.tolist()) for x in history.state_history]
-                action_history = [str(x.tolist()) for x in history.action_history]
                 mlflow.log_dict(  # type: ignore
                     {
                         "step": i,
-                        "state_history": state_history,
-                        "action_history": action_history,
-                        "value_fn": value_fn,
+                        # "state_history": state_history,
+                        # "action_history": action_history,
+                        # "value_fn": value_fn,
                     },
                     f"traces/step_{str(i).zfill(6)}.json",
                 )
@@ -320,50 +305,53 @@ def policy_gradient_algo(
         optimizer.step()
 
 
-class LineWorld(Environment):
+class LineWorld(gym.Env[int, int]):
     def __init__(self, n_cells: int):
         self.n_cells = n_cells
-        self.n_rollouts = 1
-        self.reset(1)
+        self._agent_location: int = 0
 
-    def reset(self, n_rollouts):
-        self.n_rollouts = n_rollouts
-        self.state = zeros(n_rollouts, dtype=torch.int64)
-        self.state_history = [self.state]
-        self.action_history = []
-        self.done = torch.zeros(n_rollouts)
+        self.observation_space = gym.spaces.Discrete(n_cells)
+        self.action_space = gym.spaces.Discrete(2)
+        self._action_to_direction: dict[int, int] = {0: -1, 1: 1}
 
-    def get_obs(self):
-        return one_hot(self.state, self.n_cells).float()
+    def reset(
+        self, *, seed: int | None = None, options: dict[str, Any] | None = None
+    ) -> tuple[int, dict[str, Any]]:
+        super().reset(seed=seed)
+        self._agent_location = 0
+        return self._agent_location, {"info": ""}
 
-    def transition(self, action):
-        action = 2 * action - 1  # (n_rollouts) of +/- 1
-        self.state = (self.state + action).clamp(0, self.n_cells - 1)
-        reward = (self.state == self.n_cells - 1).float()
-        reward -= (self.state == self.n_cells // 2).float()
-        self.state_history.append(self.state)
-        self.action_history.append(action)
-        return reward, self.done
+    def step(self, action: int) -> tuple[int, float, bool, bool, dict[str, Any]]:
+        direction = self._action_to_direction[action]
+        self._agent_location = max(
+            0, min(self.n_cells - 1, self._agent_location + direction)
+        )
+        terminated = self._agent_location == self.n_cells - 1
+        truncated = False
 
-    def get_history(self) -> History:
-        return History(self.state_history, self.action_history)
+        reward = 1 if terminated else 0
+        reward += -1 if self._agent_location == self.n_cells // 2 else 0
+        return self._agent_location, reward, terminated, truncated, {"info": ""}
 
-    def state_it(self):
 
-        return [
-            one_hot(torch.tensor(i, dtype=torch.int64), self.n_cells).float()
-            for i in range(self.n_cells)
-        ]
+gym.register(
+    id="LineWorld",
+    entry_point=lambda **kw: LineWorld(**kw),
+    kwargs={"n_cells": 8},
+    max_episode_steps=300,
+)
 
 
 @dataclass
 class Config:
+    env: str
     n_rollouts: int
     n_cells: int
     n_steps: int
     horizon: int
     lr: float
     gamma: float
+    lam: float
     optimizer: str
     algo: str
 
@@ -376,6 +364,7 @@ def main(
     use_mlflow = not no_mlflow
 
     config = Config(
+        env="LineWorld",
         n_rollouts=100,
         # n_rollouts=3,
         n_cells=8,
@@ -383,14 +372,14 @@ def main(
         # n_steps=10,
         horizon=10,
         lr=1e-1,
-        gamma=1.0,
+        gamma=0.99,
+        lam=0.8,
         optimizer="SGD",
         algo="policy_gradient",
     )
     model_config = ModelConfig(8, 5, 1, 2, 1)
     log_every = 10
     trace_every = 500
-    env = LineWorld(config.n_cells)
     polval = TwinPolVal.from_config(model_config)
     optimizer = SGD(
         (p for _, p in polval.named_parameters(remove_duplicate=True)), lr=config.lr
@@ -400,11 +389,12 @@ def main(
             mlflow.log_params(asdict(config))  # type: ignore
         policy_gradient_algo(
             polval,
-            env,
+            config.env,
             config.n_rollouts,
             config.horizon,
             config.n_steps,
             config.gamma,
+            config.lam,
             optimizer,
             log_every,
             trace_every,
