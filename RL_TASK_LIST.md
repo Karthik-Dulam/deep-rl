@@ -10,11 +10,27 @@ Rules:
 
 ---
 
+## 🏷️ 2026-02-08
+
+- [ ] Convert `LineWorld` to a Gymnasium-compatible env class (`reset`/`step` API)
+- [ ] Add `observation_space` and `action_space` definitions for `LineWorld`
+- [ ] Return Gymnasium step tuple: `(obs, reward, terminated, truncated, info)`
+- [ ] Update training loop to consume Gymnasium outputs (`terminated`/`truncated`)
+- [ ] Add a short smoke test to verify Gymnasium env interaction works end-to-end
+
+## 🏷️ 2026-02-07
+
+- [x] Keep/use existing RolloutBuffer as trajectory storage for per-step data
+- [x] Implement backward discounted returns-to-go + advantage = ret - val
+- [ ] Boundary handling: terminal vs truncation (finish_path(last_val))
+- [x] Implement value loss + total loss + update step (remove placeholders)
+- [ ] Run short sanity run (200–1000 steps) and check return/value/entropy trends
+
 ## 🏷️ 2026-02-05
 
-- [ ] Baseline commit so diffs work (git add -A; git commit -m "baseline")
-- [ ] Replace current RolloutBuffer with real trajectory buffer (store/finish_path/get)
-- [ ] Implement returns-to-go (discounted, backward) + advantage = ret - val
+- [x] Baseline commit so diffs work (git add -A; git commit -m "baseline")
+- [ ] Keep/use existing RolloutBuffer as trajectory storage for per-step data
+- [ ] Implement backward returns-to-go + advantage = ret - val (currently undiscounted)
 - [ ] Boundary handling: terminal vs truncation (finish_path(last_val))
 - [ ] Implement value loss + total loss + update step (remove placeholders)
 - [ ] Run short sanity run (200–1000 steps) and check return/value/entropy trends

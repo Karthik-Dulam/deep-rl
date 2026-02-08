@@ -1,3 +1,4 @@
+from collections.abc import Iterator
 import logging
 from contextlib import contextmanager
 from dataclasses import asdict, dataclass
@@ -86,14 +87,16 @@ class Environment(Protocol):
 
     def get_history(self) -> History: ...
 
+    def state_it(self) -> list | Iterator: ...
 
-class NNPolicy:
+
+class NNPolicy(nn.Module):
     def __init__(self, net, temp=1.0):
         super().__init__()
         self.net = net
         self.temp = temp
 
-    def __call__(self, obs):
+    def forward(self, obs):
         logits = self.net(obs) / self.temp
         distr = Categorical(logits=logits)
         actions = distr.sample()
@@ -105,12 +108,12 @@ class NNPolicy:
         )
 
 
-class NNValue:
+class NNValue(nn.Module):
     def __init__(self, net):
         super().__init__()
         self.net = net
 
-    def __call__(self, obs):
+    def forward(self, obs):
         return self.net(obs)
 
 
@@ -119,7 +122,7 @@ def entropy(probs):
 
 
 @dataclass
-class Rollout:
+class Step:
     obs: Tensor
     action: Tensor | int | str
     reward: Tensor
@@ -129,14 +132,14 @@ class Rollout:
 
 
 class RolloutBuffer:
-    def __init__(self, gamma: float) -> None:
-        self.buffer: list[Rollout] = []
-        self.gamma = gamma
+    def __init__(self) -> None:
+        self.buffer: list[Step] = []
+        # self.gamma = gamma
 
     def store(self, obs, action, reward, value, log_probs, done):
 
         self.buffer.append(
-            Rollout(
+            Step(
                 obs=obs,
                 action=action,
                 reward=reward,
@@ -146,14 +149,16 @@ class RolloutBuffer:
             )
         )
 
-    def reward_to_go(self, horizon):
-        trunc_buf = self.buffer[:horizon]
-        rtgs = [torch.zeros_like(buf.reward) for buf in trunc_buf]
-        for i in range(len(trunc_buf)):
-            rtgs[-i - 1] = trunc_buf[-i - 1].reward + (
-                self.gamma * rtgs[-i] if i > 0 else 0
-            )
-        return rtgs
+    #
+    # def reward_to_go(self, horizon):
+    #     trunc_buf = self.buffer[:horizon]
+    #     rtgs = [torch.zeros_like(buf.reward) for buf in trunc_buf]
+    #     for i in range(len(trunc_buf)):
+    #         rtgs[-i - 1] = trunc_buf[-i - 1].reward + (
+    #             self.gamma * rtgs[-i] if i > 0 else 0
+    #         )
+    #     return rtgs
+    #
 
 
 def once():
@@ -171,7 +176,7 @@ class ModelConfig:
     d_hidden: int
     n_hidden: int
     d_out: int
-    temp: int
+    temp: float
 
 
 class TwinPolVal(nn.Module):
@@ -182,7 +187,6 @@ class TwinPolVal(nn.Module):
         self.tail = (
             self.policy.net.mlp if self.policy.net.mlp == self.value.net.mlp else None
         )
-        self.parameters = self.policy.net.parameters
 
     def forward(self, obs) -> tuple[Tensor, Tensor, Tensor, Tensor]:
         if self.tail:
@@ -191,7 +195,7 @@ class TwinPolVal(nn.Module):
             logits = self.policy.net.linear_out(feed) / self.policy.temp
         else:
             value = self.value(obs)
-            logits = self.policy.net(obs)
+            logits = self.policy.net(obs) / self.policy.temp
         distr = Categorical(logits=logits)
         actions = distr.sample()
         log_probs = distr.log_prob(actions)
@@ -225,7 +229,7 @@ def policy_gradient_algo(
     for i in alive_it(range(n_steps)):
         optimizer.zero_grad()
         env.reset(n_rollouts)
-        rollout_buffer = RolloutBuffer(gamma)
+        rollout_buffer = RolloutBuffer()
         entropy_acc = []
         for _ in range(horizon):  # loop over time
             obs = env.get_obs()
@@ -251,15 +255,29 @@ def policy_gradient_algo(
                     value=value,
                 )
 
-        advantages = torch.stack([buf.advantage for buf in rollout_buffer.buffer])
-        log_probs = torch.stack([buf.log_probs for buf in rollout_buffer.buffer])
-        assert advantages.shape == torch.Size((horizon, n_rollouts))
-        assert log_probs.shape == torch.Size((horizon, n_rollouts))
+        buf = rollout_buffer.buffer
+        rewards = torch.stack([s.reward for s in buf], dim=1)
+        log_probs = torch.stack([s.log_probs for s in buf], dim=1)
+        values = torch.stack([s.value for s in buf], dim=1)
+        dones = torch.stack([s.done for s in buf], dim=1)
 
-        loss_pol = -(log_probs * advantages).mean()
-        loss_val = ...
+        assert rewards.shape == torch.Size((n_rollouts, horizon))
+        assert log_probs.shape == torch.Size((n_rollouts, horizon))
+        assert values.shape == torch.Size((n_rollouts, horizon))
 
+        if gamma == 0:
+            rtgs = rewards
+        else:
+            pow_t = gamma ** torch.arange(horizon)
+            weighted = rewards * pow_t
+            prefix_sums = weighted.cumsum(dim=1)
+            rtgs = (weighted + prefix_sums[:, -1:] - prefix_sums) / pow_t
+        advantages = rtgs - values
+        loss_pol = -(log_probs * advantages.detach()).mean()
+        loss_val = torch.norm(advantages)
+        loss = loss_pol + loss_val
         loss.backward()
+
         with torch.no_grad():
             entropies = torch.cat(entropy_acc, 0)
             if i % log_every == 0 and use_mlflow:
@@ -271,7 +289,9 @@ def policy_gradient_algo(
                 value = rollout_buffer.buffer[0].value
                 mlflow.log_metrics(  # type: ignore
                     {
-                        "loss": loss.item(),
+                        "loss/total": loss.item(),
+                        "loss/policy": loss_pol.item(),
+                        "loss/val": loss_val.item(),
                         "return/mean": returns.mean().item(),
                         "return/std": returns.std().item(),
                         "entropy/mean": entropies.mean().item(),
@@ -281,16 +301,22 @@ def policy_gradient_algo(
                     },
                     step=i,
                 )
+
             if i % trace_every == 0 and use_mlflow:
                 history = env.get_history()
+                value_fn = [polval.value(s.view(1, -1)).item() for s in env.state_it()]
+                state_history = [str(x.tolist()) for x in history.state_history]
+                action_history = [str(x.tolist()) for x in history.action_history]
                 mlflow.log_dict(  # type: ignore
                     {
                         "step": i,
-                        "state_history": history.state_history,
-                        "action_history": history.action_history,
+                        "state_history": state_history,
+                        "action_history": action_history,
+                        "value_fn": value_fn,
                     },
                     f"traces/step_{str(i).zfill(6)}.json",
                 )
+
         optimizer.step()
 
 
@@ -322,6 +348,13 @@ class LineWorld(Environment):
     def get_history(self) -> History:
         return History(self.state_history, self.action_history)
 
+    def state_it(self):
+
+        return [
+            one_hot(torch.tensor(i, dtype=torch.int64), self.n_cells).float()
+            for i in range(self.n_cells)
+        ]
+
 
 @dataclass
 class Config:
@@ -346,11 +379,11 @@ def main(
         n_rollouts=100,
         # n_rollouts=3,
         n_cells=8,
-        n_steps=50000,
+        n_steps=20000,
         # n_steps=10,
         horizon=10,
         lr=1e-1,
-        gamma=0.99,
+        gamma=1.0,
         optimizer="SGD",
         algo="policy_gradient",
     )
