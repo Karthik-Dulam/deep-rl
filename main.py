@@ -1,4 +1,6 @@
 import logging
+import numpy as np
+from gymnasium.wrappers import TransformObservation
 from contextlib import contextmanager
 from dataclasses import asdict, dataclass
 from logging import getLogger
@@ -159,6 +161,24 @@ class ModelConfig:
     temp: float
 
 
+@dataclass
+class Config:
+    env: str
+    n_rollouts: int
+    n_cells: int
+    n_steps: int
+    horizon: int
+    gamma: float
+    lam: float
+    lr: float
+    optimizer: str
+    algo: str
+    max_episode_steps: int = 20
+    vectorization_mode: str = "async"
+    log_every: int = 10
+    trace_every: int = 500
+
+
 class TwinPolVal(nn.Module):
     def __init__(self, policy: NNPolicy, value: NNValue) -> None:
         super().__init__()
@@ -196,24 +216,28 @@ class TwinPolVal(nn.Module):
 
 def policy_gradient_algo(
     polval: TwinPolVal,
-    env: str,
-    n_rollouts: int,
-    horizon: int,
-    n_steps: int,
-    gamma: float,
-    lam: float,
     optimizer: Optimizer,
-    log_every: int,
-    trace_every: int,
+    config: Config,
     use_mlflow: bool = True,
 ):
+    n_rollouts = config.n_rollouts
+    n_cells = config.n_cells
+    horizon = config.horizon
+    gamma = config.gamma
+    lam = config.lam
+
     envs = gym.make_vec(
-        env, n_rollouts, max_episode_steps=20, vectorization_mode="async"
+        config.env,
+        n_rollouts,
+        max_episode_steps=config.max_episode_steps,
+        vectorization_mode=config.vectorization_mode,
+        n_cells=n_cells,
+        wrappers=[one_hot_obs(n_cells)],
     )
     obs, _ = envs.reset()
     obs = torch.as_tensor(obs)
 
-    for i in alive_it(range(n_steps)):
+    for i in alive_it(range(config.n_steps)):
         optimizer.zero_grad()
         rollout_buffer = RolloutBuffer()
         entropy_acc = []
@@ -222,8 +246,11 @@ def policy_gradient_algo(
             value = value.flatten(0)
             assert value.shape == torch.Size((n_rollouts,))
             with torch.no_grad():
-                obs, rewards, terminations, truncations, _ = envs.step(actions)
-                obs = torch.as_tensor(obs)
+                step_out = envs.step(actions.tolist())
+                # info = step_out[-1]
+                obs, rewards, terminations, truncations = map(
+                    torch.as_tensor, step_out[:4]
+                )
                 assert rewards.shape == torch.Size([n_rollouts])
 
                 probs = softmax(logits, -1)
@@ -241,7 +268,7 @@ def policy_gradient_algo(
                     truncations=truncations,
                 )
         with torch.no_grad():
-            rollout_buffer.last_value = polval.value(obs)
+            rollout_buffer.last_value = polval.value(obs).flatten(0)
 
         buf = rollout_buffer.buffer
         rewards = torch.stack([s.rewards for s in buf])
@@ -258,19 +285,21 @@ def policy_gradient_algo(
         gae = 0
         for t in reversed(range(horizon)):
             delta_t = (
-                rewards[t] + gamma * (1 - terminations[t]) * values[t + 1] - values[t]
+                rewards[t] + gamma * (~terminations[t]) * values[t + 1] - values[t]
             )
-            gae = delta_t + lam * gamma * gae
+            gae = delta_t + lam * gamma * (~terminations[t]) * gae
             advantages[t] = gae
 
         loss_pol = -(log_probs * advantages.detach()).mean()
-        loss_val = advantages.pow(2).mean()
+        with torch.no_grad():
+            returns = (advantages + values[:horizon]).detach()
+        loss_val = (returns - values[:horizon]).pow(2).mean()
         loss = loss_pol + loss_val
         loss.backward()
 
         with torch.no_grad():
             entropies = torch.cat(entropy_acc, 0)
-            if i % log_every == 0 and use_mlflow:
+            if i % config.log_every == 0 and use_mlflow:
                 returns = sum(
                     (buf.rewards for buf in rollout_buffer.buffer),
                     torch.zeros(n_rollouts),
@@ -291,7 +320,7 @@ def policy_gradient_algo(
                     step=i,
                 )
 
-            if i % trace_every == 0 and use_mlflow:
+            if i % config.trace_every == 0 and use_mlflow:
                 mlflow.log_dict(  # type: ignore
                     {
                         "step": i,
@@ -334,6 +363,21 @@ class LineWorld(gym.Env[int, int]):
         return self._agent_location, reward, terminated, truncated, {"info": ""}
 
 
+def one_hot_obs(n_cells: int):
+    eye = np.eye(n_cells, dtype=np.float32)
+
+    def wrap(env: gym.Env[int, int]):
+        return TransformObservation(
+            env,
+            lambda obs: eye[int(obs)],
+            observation_space=gym.spaces.Box(
+                0.0, 1.0, shape=(n_cells,), dtype=np.float32
+            ),
+        )
+
+    return wrap
+
+
 gym.register(
     id="LineWorld",
     entry_point=lambda **kw: LineWorld(**kw),
@@ -342,18 +386,23 @@ gym.register(
 )
 
 
-@dataclass
-class Config:
-    env: str
-    n_rollouts: int
-    n_cells: int
-    n_steps: int
-    horizon: int
-    lr: float
-    gamma: float
-    lam: float
-    optimizer: str
-    algo: str
+def test_lineworld():
+    env = gym.make("LineWorld", n_cells=2, max_episode_steps=20)
+    obs, _ = env.reset()
+    assert isinstance(obs, int)
+
+    n_cells = 24
+    num_envs = 4
+    env = gym.make_vec(
+        "LineWorld",
+        n_cells=n_cells,
+        num_envs=num_envs,
+        max_episode_steps=69,
+        vectorization_mode="async",
+        wrappers=[one_hot_obs(n_cells)],
+    )
+    obs, _ = env.reset()
+    assert obs.shape == (num_envs, n_cells)
 
 
 @app.command()
@@ -365,41 +414,32 @@ def main(
 
     config = Config(
         env="LineWorld",
-        n_rollouts=100,
+        n_rollouts=2**5,
         # n_rollouts=3,
         n_cells=8,
-        n_steps=20000,
-        # n_steps=10,
+        # n_steps=20000,
+        n_steps=200,
         horizon=10,
-        lr=1e-1,
         gamma=0.99,
         lam=0.8,
+        log_every=10,
+        trace_every=500,
+        lr=1e-1,
         optimizer="SGD",
         algo="policy_gradient",
     )
     model_config = ModelConfig(8, 5, 1, 2, 1)
-    log_every = 10
-    trace_every = 500
     polval = TwinPolVal.from_config(model_config)
     optimizer = SGD(
         (p for _, p in polval.named_parameters(remove_duplicate=True)), lr=config.lr
     )
+
     with mlflow_context(use_mlflow):
         if use_mlflow:
-            mlflow.log_params(asdict(config))  # type: ignore
-        policy_gradient_algo(
-            polval,
-            config.env,
-            config.n_rollouts,
-            config.horizon,
-            config.n_steps,
-            config.gamma,
-            config.lam,
-            optimizer,
-            log_every,
-            trace_every,
-            use_mlflow,
-        )
+            mlflow.log_params(asdict(config))
+
+        policy_gradient_algo(polval, optimizer, config, use_mlflow)
+    print("Training Finsihed Sucessfully!")
 
 
 if __name__ == "__main__":

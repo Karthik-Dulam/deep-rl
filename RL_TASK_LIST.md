@@ -12,11 +12,11 @@ Rules:
 
 ## 🏷️ 2026-02-09
 
-- [ ] Convert vector env boundaries to Torch tensors (`obs`, `actions`, `rewards`, `done` masks)
-- [ ] Fix GAE/value tensor shapes (`values` should include bootstrap value at `t+1`)
-- [ ] Implement critic target as `returns = advantages + values[:-1]` and MSE value loss
-- [ ] Decide and apply terminal/truncation bootstrap policy consistently in delta/GAE
-- [ ] Add a smoke test for `gym.make("LineWorld")` and `gym.make_vec(...)` step/reset loop
+- [x] Convert vector env boundaries to Torch tensors (`obs`, `actions`, `rewards`, `done` masks)
+- [x] Fix GAE/value tensor shapes (`values` should include bootstrap value at `t+1`)
+- [x] Implement critic target as `returns = advantages + values[:-1]` and MSE value loss
+- [x] Decide and apply terminal/truncation bootstrap policy consistently in delta/GAE
+- [x] Add a smoke test for `gym.make("LineWorld")` and `gym.make_vec(...)` step/reset loop
 - [ ] Run a short sanity training run (200-1000 steps) and log/check return/value/entropy trends
 
 ## 🏷️ 2026-02-08
