@@ -10,6 +10,13 @@ Rules:
 
 ---
 
+## 🏷️ 2026-02-11
+
+- [x] Run smoke checks for actor-critic training loop
+- [ ] Run smoke checks for policy-gradient training loop
+- [x] Run sanity training for actor-critic and check return/value/entropy behavior
+- [ ] Run short sanity training for policy-gradient and check return/entropy behavior
+
 ## 🏷️ 2026-02-09
 
 - [x] Convert vector env boundaries to Torch tensors (`obs`, `actions`, `rewards`, `done` masks)
